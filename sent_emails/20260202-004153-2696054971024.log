@@ -1,0 +1,36 @@
+Content-Type: multipart/alternative;
+ boundary="===============6127301068983466899=="
+MIME-Version: 1.0
+Subject: Aktivasi Akun Toko Hadroh Anda
+From: noreply@tokohadroh.com
+To: admin22@gmail.com
+Date: Sun, 01 Feb 2026 17:41:53 -0000
+Message-ID: <176996771355.17292.7870243416805044245@LAPTOP-9N188O37>
+
+--===============6127301068983466899==
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+
+
+    Halo admin22@gmail.com,
+    Terima kasih telah mendaftar. Klik tombol di bawah untuk aktivasi:
+    
+        Aktivasi Akun
+    
+    
+--===============6127301068983466899==
+Content-Type: text/html; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+
+
+    <p>Halo admin22@gmail.com,</p>
+    <p>Terima kasih telah mendaftar. Klik tombol di bawah untuk aktivasi:</p>
+    <a href="http://127.0.0.1:8000/users/activate/41/d3cklt-5fd217d461d035dc418f6d2a2655c830/" style="background: #F2711C; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">
+        Aktivasi Akun
+    </a>
+    
+--===============6127301068983466899==--
+
+-------------------------------------------------------------------------------
